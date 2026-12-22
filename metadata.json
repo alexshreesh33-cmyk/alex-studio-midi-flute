@@ -1,0 +1,6 @@
+{
+  "name": "Alex Shreesh Flute Studio",
+  "description": "Play original zero-noise Indian and Nepali flutes across a full 7-color C0–C8 MIDI keyboard with a colorful mixing console by Alex Shreesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
